@@ -1,0 +1,29 @@
+{
+  "name": "node-playground",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "oxlint",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.28.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0"
+  }
+}
