@@ -12,7 +12,7 @@ export async function downloadZip(url: string): Promise<string> {
     throw new Error(`下载失败：HTTP ${response.status}`);
   }
 
-  const filePath = resolve("cache", "hybrid-h5.zip");
+  const filePath = resolve("files", "zip-dir", "hybrid-h5.zip");
 
   await mkdir(dirname(filePath), { recursive: true });
 
